@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Feby Ashorika Ningrhum</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: #fff8f7;
+        color: #754c52;
+      }
+
+      /* NAVBAR */
+      header {
+        background: #d995a3;
+        padding: 20px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        box-shadow: 0 2px 10px #e8aeb733;
+      }
+
+      .logo {
+        font-family: "Playfair Display", serif;
+        font-size: 30px;
+        color: #754c52;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #754c52;
+        margin-left: 20px;
+        font-size: 14px;
+        transition: 0.3s;
+      }
+
+      nav a:hover {
+        color: #d17d91;
+      }
+
+      /* HERO */
+      .hero {
+        min-height: 90vh;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 60px 8%;
+        flex-wrap: wrap;
+        gap: 30px;
+        background: linear-gradient(135deg, #fff0f1, #f8dce2);
+
+        position: relative;
+        overflow: hidden;
+      }
+
+      .flower-decoration {
+        position: absolute;
+        font-size: 35px;
+        opacity: 0.65;
+        pointer-events: none;
+        animation: floating 4s ease-in-out infinite;
+        z-index: 0;
+      }
+
+      .flower-1 {
+        top: 15%;
+        left: 5%;
+      }
+
+      .flower-2 {
+        top: 20%;
+        right: 8%;
+      }
+
+      .flower-3 {
+        bottom: 15%;
+        left: 10%;
+      }
+
+      .flower-4 {
+        bottom: 12%;
+        right: 5%;
+      }
+
+      hero-text,
+      .hero img {
+        position: relative;
+        z-index: 1;
+      }
+
+      @keyframes floating {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-12px);
+        }
+      }
+
+      .hero-text {
+        max-width: 550px;
+      }
+
+      .hero-text h4 {
+        color: #b76e79;
+        letter-spacing: 3px;
+        margin-bottom: 15px;
+      }
+
+      .hero-text h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 50px;
+        margin-bottom: 15px;
+        color: #754c52;
+      }
+
+      .hero-text h1 span {
+        color: #754c52;
+        font-size: 50px;
+      }
+
+      .hero-text p {
+        line-height: 1.8;
+        margin-bottom: 25px;
+      }
+
+      .btn {
+        background: #b76e79;
+        color: white;
+        padding: 13px 28px;
+        text-decoration: none;
+        border-radius: 30px;
+        display: inline-block;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #754c52;
+        transform: translateY(-3px);
+      }
+
+      .hero img {
+        width: 280px;
+        height: 330px;
+        object-fit: cover;
+        border-radius: 150px 150px 30px 30px;
+        border: 8px solid white;
+        box-shadow: 0 10px 30px #b76e7940;
+      }
+
+      /* SECTION */
+      section {
+        padding: 75px 10%;
+      }
+
+      .judul {
+        text-align: center;
+        font-family: "Playfair Display", serif;
+        font-size: 35px;
+        color: #b76e79;
+        margin-bottom: 35px;
+      }
+
+      .card {
+        background: white;
+        padding: 30px;
+        border-radius: 20px;
+        border: 1px solid #f4d8dc;
+        box-shadow: 0 5px 20px #b76e7912;
+        margin-bottom: 20px;
+        line-height: 1.9;
+      }
+
+      .data-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+      }
+
+      .data-item {
+        background: #fff0f1;
+        padding: 18px;
+        border-radius: 12px;
+      }
+
+      .data-item b {
+        color: #b76e79;
+      }
+
+      /* SKILLS */
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .skills span {
+        background: #f8dce2;
+        border: 1px solid #e8aeb7;
+        padding: 15px 25px;
+        border-radius: 30px;
+        transition: 0.3s;
+      }
+
+      .skills span:hover {
+        background: #b76e79;
+        color: white;
+        transform: translateY(-5px);
+      }
+
+      /* PENDIDIKAN */
+      .education {
+        border-left: 3px solid #d995a3;
+        padding-left: 25px;
+        margin: 20px 0;
+      }
+
+      .education h3 {
+        color: #b76e79;
+      }
+
+      /* CONTACT */
+      .contact {
+        text-align: center;
+        background: #fff0f1;
+        border-radius: 20px;
+        padding: 35px;
+        line-height: 2.5;
+      }
+
+      .contact a {
+        color: #b76e79;
+        text-decoration: none;
+      }
+
+      /* FOOTER */
+      footer {
+        background: #754c52;
+        color: white;
+        text-align: center;
+        padding: 25px;
+        font-size: 13px;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+          gap: 15px;
+        }
+
+        nav {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 10px;
+        }
+
+        nav a {
+          margin: 0;
+        }
+
+        .hero {
+          text-align: center;
+        }
+
+        .hero-text h1 {
+          font-size: 35px;
+        }
+
+        .data-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* BACKGROUND CANTIK ABOUT ME */
+      #about {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(135deg, #fff0f3, #ffe1e8, #fff8f7);
+      }
+
+      /* Hiasan bunga */
+      #about::before {
+        content: "🌸";
+        position: absolute;
+        top: 40px;
+        left: 45px;
+        font-size: 55px;
+        opacity: 0.45;
+      }
+      #about::after {
+        content: "🌷";
+        position: absolute;
+        bottom: 35px;
+        right: 50px;
+        font-size: 60px;
+        opacity: 0.45;
+      }
+
+      /* Kartu About Me */
+      #about .card {
+        position: relative;
+        z-index: 1;
+        background: rgba(255, 255, 255, 0.88);
+        border: 1px solid #f5cbd5;
+        border-radius: 25px;
+        box-shadow: 0 10px 30px rgba(183, 110, 121, 0.12);
+      }
+
+      /* BACKGROUND PERSONAL INFORMATION */
+      #data {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(135deg, #fff0f3, #ffe1e8, #fff8f7);
+      }
+
+      /* Hiasan bunga */
+      #data::before {
+        content: "🌸";
+        position: absolute;
+        top: 40px;
+        left: 45px;
+        font-size: 55px;
+        opacity: 0.45;
+        animation: floating 4s ease-in-out infinite;
+      }
+
+      #data::after {
+        content: "🌷";
+        position: absolute;
+        bottom: 35px;
+        right: 50px;
+        font-size: 60px;
+        opacity: 0.45;
+        animation: floating 4s ease-in-out infinite;
+      }
+
+      /* Kartu data diri */
+      #data .card {
+        position: relative;
+        z-index: 1;
+        background: rgba(255, 255, 255, 0.9);
+        border: 1px solid #f5cbd5;
+        border-radius: 25px;
+        box-shadow: 0 10px 30px rgba(183, 110, 121, 0.12);
+      }
+      /* Kotak informasi */
+      #data .data-item {
+        background: #fff0f3;
+        border: 1px solid #fce0e6;
+        border-radius: 18px;
+        transition: 0.3s;
+      }
+
+      #data .data-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px #e8aeb733;
+      }
+
+      /* BACKGROUND MY EDUCATION */
+      #education {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(135deg, #fff0f3, #ffe1e8, #fff8f7);
+      }
+
+      /* Hiasan bunga */
+      #education::before {
+        content: "🌸";
+        position: absolute;
+        top: 40px;
+        left: 45px;
+        font-size: 55px;
+        opacity: 0.45;
+        animation: floating 4s ease-in-out infinite;
+      }
+
+      #education::after {
+        content: "🌷";
+        position: absolute;
+        bottom: 35px;
+        right: 50px;
+        font-size: 60px;
+        opacity: 0.45;
+        animation: floating 4s ease-in-out infinite;
+      }
+
+      /* Kartu pendidikan */
+      #education .card {
+        position: relative;
+        z-index: 1;
+        background: rgba(255, 255, 255, 0.9);
+        border: 1px solid #f5cbd5;
+        border-radius: 25px;
+        box-shadow: 0 10px 30px rgba(183, 110, 121, 0.12);
+      }
+
+      /* Garis pendidikan */
+      #education .education {
+        border-left: 3px solid #d995a3;
+        padding-left: 25px;
+        transition: 0.3s;
+      }
+
+      #education .education:hover {
+        transform: translateX(8px);
+      }
+
+      /* BACKGROUND TAMAN BUNGA */
+      #skills,
+      #experience {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(135deg, #fff0f3, #ffe1e8, #fff8f7);
+      }
+
+      /* Bunga dekorasi */
+      #skills::before,
+      #experience::before {
+        content: "🌸  🌷  🌼";
+        position: absolute;
+        top: 25px;
+        left: 25px;
+        font-size: 35px;
+        opacity: 0.55;
+        letter-spacing: 15px;
+      }
+
+      #skills::after,
+      #experience::after {
+        content: "🌷  🌸  🌼";
+        position: absolute;
+        bottom: 25px;
+        right: 25px;
+        font-size: 35px;
+        opacity: 0.55;
+        letter-spacing: 15px;
+      }
+
+      /* Tambahan bunga di tengah */
+      #skills .skills,
+      #experience .card {
+        position: relative;
+        z-index: 1;
+      }
+
+      /* Efek kartu */
+      #experience .card {
+        background: rgba(255, 255, 255, 0.92);
+        border: 1px solid #f5cbd5;
+        border-radius: 25px;
+        box-shadow: 0 10px 30px #b76e791c;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header>
+      <div class="logo">♡ My Portfolio</div>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">Tentang</a>
+        <a href="#data">Data Diri</a>
+        <a href="#education">Pendidikan</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </header>
+
+    <!-- BERANDA -->
+    <div class="hero" id="home">
+      <!-- BUNGA DEKORASI -->
+      <div class="flower-decoration flower-1">🌸</div>
+      <div class="flower-decoration flower-2">🌷</div>
+      <div class="flower-decoration flower-3">🌼</div>
+      <div class="flower-decoration flower-4">🌸</div>
+
+      <div class="hero-text">
+        <h4>WELCOME TO MY PORTFOLIO ♡</h4>
+
+        <h1>♡ Feby Ashorika Ningrhum ♡</h1>
+
+        <p>
+          Saya adalah pribadi yang kreatif, adaptif, dan bertanggung jawab. Saya
+          memiliki motivasi tinggi untuk terus belajar, mengembangkan kemampuan,
+          serta menghadapi tantangan baru. Melalui portofolio ini, saya ingin
+          memperkenalkan diri, kemampuan, dan pengalaman yang saya miliki.
+        </p>
+
+        <a href="#about" class="btn">Tentang Saya ♡</a>
+      </div>
+
+    </div>
+
+    <!-- TENTANG -->
+    <section id="about">
+      <h2 class="judul">About Me ♡</h2>
+
+      <div class="card">
+        <p>
+          Halo! Perkenalkan, saya Feby Ashorika Ningrhum, mahasiswa Program Studi
+          Manajemen Informatika di Universitas Dumai. Saya memiliki semangat
+          untuk terus belajar, mengembangkan kemampuan, serta menambah
+          pengalaman di bidang teknologi informasi. Saya merupakan pribadi yang
+          disiplin, kreatif, teliti, dan bertanggung jawab. Saya juga senang
+          mempelajari hal-hal baru serta mampu bekerja secara mandiri maupun
+          dalam tim. Saya berharap dapat mengembangkan potensi diri dan
+          menerapkan ilmu yang telah saya pelajari untuk memberikan kontribusi
+          positif di dunia kerja.
+        </p>
+      </div>
+    </section>
+
+    <!-- DATA DIRI -->
+    <section id="data">
+      <h2 class="judul">Personal Information</h2>
+
+      <div class="card data-grid">
+        <div class="data-item">
+          <b>♡ Nama Lengkap</b>
+          <p>Feby Ashorika Ningrhum</p>
+        </div>
+
+        <div class="data-item">
+          <b>♡ Tempat, Tanggal Lahir</b>
+          <p>Dumai, 1 Februari 2007</p>
+        </div>
+
+        <div class="data-item">
+          <b>♡ Jenis Kelamin</b>
+          <p>Perempuan</p>
+        </div>
+
+        <div class="data-item">
+          <b>♡ Alamat</b>
+          <p>Jl. Pemuda Darat</p>
+        </div>
+
+        <div class="data-item">
+          <b>♡ Email</b>
+          <p>febyngrhum127@gmail.com</p>
+        </div>
+
+        <div class="data-item">
+          <b>♡ Hobi</b>
+          <p>Jogging, Bulutangkis</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENDIDIKAN -->
+    <section id="education">
+      <h2 class="judul">My Education</h2>
+
+      <div class="card">
+        <div class="education">
+          <h3>SD</h3>
+          <p>SDN 003 PKL-Sesai</p>
+        </div>
+
+        <div class="education">
+          <h3>SMP</h3>
+          <p>SMPN 4 Dumai</p>
+        </div>
+
+        <div class="education">
+          <h3>SMA / SMK</h3>
+          <p>SMKN 1 Dumai</p>
+        </div>
+
+        <div class="education">
+          <h3>Perguruan Tinggi</h3>
+          <p>Universitas Dumai</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section id="skills">
+      <h2 class="judul">My Skills ♡</h2>
+
+      <div class="skills">
+        <span>HTML</span>
+        <span>Database</span>
+        <span>Microsoft Word</span>
+        <span>Microsoft Excel</span>
+        <span>Desain Grafis</span>
+        <span>Komunikasi</span>
+        <span>Kerja Sama Tim</span>
+      </div>
+    </section>
+
+    <!-- PENGALAMAN -->
+    <section id="experience">
+      <h2 class="judul">My Experience</h2>
+
+      <div class="card">
+        <h3>Pengalaman dan Prestasi</h3>
+        <p>
+          Saya pernah melaksanakan kegiatan magang di Kantor Bank Tabungan 
+          Negara (BTN) Dumai. Melalui kegiatan ini, saya memperoleh
+          pengalaman di lingkungan kerja perkantoran, belajar memahami proses
+          administrasi, serta meningkatkan kedisiplinan, ketelitian, dan
+          tanggung jawab dalam menyelesaikan tugas. Saat ini, saya hanya 
+          membantu orang tua dirumah berjualan air minum isi ulang (Depot Air Minum).
+        </p>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="contact">
+      <h2 class="judul">Contact Me ♡</h2>
+
+      <div class="contact">
+        <p>♡ Email: febyngrhum127@gmail.com</p>
+        <p>♡ WhatsApp: 088279241814</p>
+        <p>♡ Instagram: @_fby.ca</p>
+        <p>♡ Terima kasih sudah mengunjungi portofolio saya!</p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>♡ Copyright © 2026 My Personal Portfolio ♡</p>
+      <p>Made with Love from Feby Ashorika Ningrhum 🌸</p>
+    </footer>
+  </body>
+</html>
